@@ -88,10 +88,10 @@
         "Distributed scanner nodes, durable job queue, attack-path analysis, remediation verification, enterprise SSO/SCIM and production operations controls remain future work."
       ],
       "latest_commit": {
-        "sha": "1267afc68133b51317bcf41b57b844a89726926d",
-        "short_sha": "1267afc",
-        "date": "2026-11-26T18:58:08Z",
-        "url": "https://github.com/HuginnsHammer/VANTAGE/commit/1267afc68133b51317bcf41b57b844a89726926d"
+        "sha": "f1b631120dc998dfa0f9adb620bd98a0fbed6a64",
+        "short_sha": "f1b6311",
+        "date": "2026-11-27T18:01:55Z",
+        "url": "https://github.com/HuginnsHammer/VANTAGE/commit/f1b631120dc998dfa0f9adb620bd98a0fbed6a64"
       },
       "source_url": "https://github.com/HuginnsHammer/VANTAGE/blob/main/PORTFOLIO.json"
     }
